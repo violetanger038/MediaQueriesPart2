@@ -1,0 +1,58 @@
+h1 {
+  color: gray;
+  font-size: 50px;
+  margin: 0;
+}
+
+body {
+  height: 100vh;
+  display: block;
+  background: white;
+}
+
+/* START BELOW THIS LINE */
+@media(min-width:1000px){
+  body{
+    background-color:teal ;
+  }
+}
+@media(max-width:999px) , (min-width:700){
+  body{
+    background-color: plum;
+  }
+}
+@media(max-width:699px) {
+  body{
+    background-color:lightgray;
+  }
+}
+@media(min-width:900px) and (max-height:500px){
+  h1{
+    font-size: 36px;
+    letter-spacing:4px ;
+  }
+}
+@media(max-width:500px) ,(min-height:700px){
+  #one{
+    text-decoration: underline;
+  }
+  #three{
+    text-transform: uppercase;
+  }
+}
+@media(orientation: landscape){
+  body{
+    display: flex;
+    flex-direction: row;
+  }
+}
+@media(orientation: portrait) and (max-width:400px){
+  body{
+    font-size:32px;
+    line-height: 1px;
+    aspect-ratio: 16 / 9 ;
+  }
+  #two{
+    border-bottom: 6px solid gray;
+  }
+}
